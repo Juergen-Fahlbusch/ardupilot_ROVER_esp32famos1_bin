@@ -1,0 +1,30 @@
+Ardupilot Rover Binaries 
+for Platform ESP32 (ESP-32 DevKit C) 
+
+Used Pins:
+
+RCin  GPIO  36
+RCout GPIOs 25; 27; 33; 32; 26; 0
+
+I2C
+-SDA  GPIO  21
+-SCL  GPIO  22
+
+I2C Devices 
+-IMU MPU6000 ADR 0x68 ROTATION_YAW_270
+-COMPASS IST8310 ADR 0x0E ROTATION_NONE
+
+SDCARD GPIO 
+-MOSI GPIO  23   
+-MISO GPIO  19
+-SCLK GPIO  18
+-CS   GPIO   5
+  
+WIFI 
+-TCP
+-SSID ardupilot123
+-PSWD ardupilot123
+
+DEFAULTS
+LOG_BACKEND_TYPE  0 (disabled)
+ARMING_SKIPCHK   72 
